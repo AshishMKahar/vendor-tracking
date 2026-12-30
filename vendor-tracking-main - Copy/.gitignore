@@ -1,0 +1,56 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# local env + supabase cli state
+.env
+supabase/.temp/
+
+# colleague's local test reports (kept on this laptop only)
+docs/testing_ashish_24_12_26/
+
+# PocketBase data, binaries and server build output
+pb_data/
+backups/
+pocketbase.exe
+pbtmp/
+pb.zip
+vendor-server/web/

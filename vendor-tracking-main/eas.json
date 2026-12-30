@@ -1,0 +1,19 @@
+{
+    "cli":  {
+                "appVersionSource":  "local"
+            },
+    "build":  {
+                  "preview":  {
+                                  "distribution":  "internal",
+                                  "android":  {
+                                                  "buildType":  "apk"
+                                              },
+                                  "env":  {
+                                              "EXPO_PUBLIC_POCKETBASE_URL":  "https://desktop-nh5b0ic.tail148a98.ts.net"
+                                          }
+                              },
+                  "production":  {
+
+                                 }
+              }
+}
